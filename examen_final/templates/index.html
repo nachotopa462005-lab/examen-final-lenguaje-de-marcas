@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h2>{{ data.datos_personales.nombre }} {{ data.datos_personales.apellidos }}</h2>
+    <p>{{ data.datos_personales.email }}</p>
+    <a href="/login" class="admin-btn">Admin</a>
+</header>
+
+<h1>Mi Portafolio</h1>
+
+<div class="container">
+
+    <div class="seccion">
+        <h2>Experiencia</h2>
+        {% for exp in data.experiencia %}
+        <div class="bubble">
+            <h3>{{ exp.nombre }}</h3>
+            <p>{{ exp.puesto }}</p>
+            <span>{{ exp.periodo }}</span>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="seccion">
+        <h2>Formación</h2>
+        {% for f in data.formacion %}
+        <div class="bubble">
+            <h3>{{ f.centro }}</h3>
+            <p>{{ f.estudios }}</p>
+            <span>{{ f.periodo }}</span>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="seccion">
+        <h2>Hobbies</h2>
+        {% for h in data.Hobbies %}
+        <div class="bubble">
+            <h3>{{ h.hobbie }}</h3>
+            <p>{{ h.descripcion }}</p>
+        </div>
+        {% endfor %}
+    </div>
+
+</div>
+
+</body>
+</html>

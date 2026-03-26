@@ -1,0 +1,51 @@
+{
+    "datos_personales": {
+        "nombre": "Nicolas Ignacio",
+        "apellidos": "Topa",
+        "email": "nachotopa462005@gmail.com"
+    },
+    "formacion": [
+        {
+            "centro": "Escuela Castelfranco",
+            "periodo": "2008-2018",
+            "estudios": "escuela en la cual curse el jardin, escuela primaria y parte de la ESO"
+        },
+        {
+            "centro": "Escuela Dante Alighieri",
+            "periodo": "2019-2022",
+            "estudios": "Aqui he cursado parte de la eso restante y bachiller completo"
+        },
+        {
+            "centro": "CEAC",
+            "periodo": "2025-actualmente",
+            "estudios": "Actualmente cursando 1ºASIR"
+        }
+    ],
+    "experiencia": [
+        {
+            "nombre": "Circo loco",
+            "periodo": "01/06/2023-15/12/2023",
+            "puesto": "Camarero y barista"
+        },
+        {
+            "nombre": "Sooners steack house",
+            "periodo": "01/01/2024-20/6/2024",
+            "puesto": "Camarero"
+        },
+        {
+            "nombre": "Sadival",
+            "periodo": "01/8/2024-20/12/2024",
+            "puesto": "Mozo de almacen"
+        }
+    ],
+    "Hobbies": [
+        {
+            "hobbie": "Rugby",
+            "descripcion": "Actualmente soy jugador de rugby profesional en Valencia y me gusta disfrutar de mi pasion"
+        },
+        {
+            "hobbie": "Gimnasio",
+            "descripcion": "En general mo solo el gimnasio si no hacer deporte en si me apasiona y me entretiene dia a dia"
+        }
+    ]
+}

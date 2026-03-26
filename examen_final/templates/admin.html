@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Panel Admin</h1>
+<a href="/logout">Cerrar sesión</a>
+
+<h2>Experiencia</h2>
+{% for exp in data.experiencia %}
+<div>
+    {{ exp.nombre }} - {{ exp.puesto }}
+    <a href="/eliminar/experiencia/{{ loop.index0 }}">❌</a>
+</div>
+{% endfor %}
+
+<h3>Agregar Experiencia</h3>
+<form method="POST" action="/agregar/experiencia">
+    <input name="nombre" placeholder="Empresa">
+    <input name="puesto" placeholder="Puesto">
+    <input name="periodo" placeholder="Periodo">
+    <button>Agregar</button>
+</form>
+
+<hr>
+
+<h2>Formación</h2>
+{% for f in data.formacion %}
+<div>
+    {{ f.centro }}
+    <a href="/eliminar/formacion/{{ loop.index0 }}">❌</a>
+</div>
+{% endfor %}
+
+<h3>Agregar Formación</h3>
+<form method="POST" action="/agregar/formacion">
+    <input name="centro" placeholder="Centro">
+    <input name="estudios" placeholder="Estudios">
+    <input name="periodo" placeholder="Periodo">
+    <button>Agregar</button>
+</form>
+
+<hr>
+
+<h2>Hobbies</h2>
+{% for h in data.Hobbies %}
+<div>
+    {{ h.hobbie }}
+    <a href="/eliminar/hobbies/{{ loop.index0 }}">❌</a>
+</div>
+{% endfor %}
+
+<h3>Agregar Hobby</h3>
+<form method="POST" action="/agregar/hobbies">
+    <input name="hobbie" placeholder="Hobby">
+    <input name="descripcion" placeholder="Descripción">
+    <button>Agregar</button>
+</form>
+
+</body>
+</html>
